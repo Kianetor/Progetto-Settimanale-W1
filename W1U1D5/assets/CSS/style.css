@@ -1,0 +1,154 @@
+/* Portfolio Page — Settimana I, Giorno III
+   Concetti: selettori, pseudo-classi, colori, tipografia, background.
+   Niente padding/margin/border (giorno IV). */
+
+
+/* Body: tipografia di base */
+body {
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #2b2b2b;
+  background-color: #fafafa;
+}
+
+
+/* Header */
+#site-header {
+  background-color: hsl(220, 40%, 20%);
+  background-image: url(https://images.pexels.com/photos/37430929/pexels-photo-37430929.jpeg);
+  background-size: cover;
+  background-position: center;
+  color: blue;
+  text-align: center;
+  line-height: 2.4;
+}
+
+#site-header h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.tagline {
+  color: rgb(203, 40, 40);
+  font-style: italic;
+  
+}
+
+
+/* Nav */
+nav a {
+  color: hsl(45, 90%, 70%);
+  font-weight: bold;
+  line-height: 3;
+}
+
+nav a:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+
+/* Titoli del main */
+h2 {
+  font-size: 1.8rem;
+  color: hsl(220, 60%, 30%);
+  text-align: left;
+  line-height: 2.4;
+}
+
+h3 {
+  font-size: 1.2rem;
+  color: hsl(220, 30%, 25%);
+  text-align: left;
+  line-height: 2.2;
+}
+
+
+/* Sezione "Chi sono" */
+#chi-sono {
+  background-color: #ffffff;
+  text-align: justify;
+}
+
+#chi-sono p:first-of-type {
+  font-size: 1.15rem;
+  font-style: italic;
+  color: hsl(220, 30%, 25%);
+}
+
+
+/* Lista competenze a righe alternate */
+.skill-list {
+  line-height: 2.2;
+}
+
+.skill-list li:nth-child(odd) {
+  background-color: #f5f7fb;
+}
+
+.skill-list li:nth-child(even) {
+  background-color: #ffffff;
+}
+
+.skill-list li:first-child {
+  font-weight: bold;
+}
+
+
+/* Progetti alternati */
+.project:nth-of-type(odd) {
+  background-color: hsl(45, 60%, 96%);
+}
+
+.project:nth-of-type(even) {
+  background-color: #ffffff;
+}
+
+
+/* Form contatti */
+label {
+  font-weight: bold;
+  color: hsl(220, 60%, 25%);
+}
+
+input,
+textarea {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  width: 60%;
+  background-color: #f5f7fb;
+}
+
+input:focus,
+textarea:focus {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+#consenso {
+  width: auto;
+}
+
+button {
+  color: #ffffff;
+  background-color: hsl(220, 60%, 30%);
+  font-weight: bold;
+  width: 30%;
+}
+
+button:hover {
+  color: hsl(45, 90%, 80%);
+  background-color: hsl(220, 60%, 45%);
+}
+
+
+/* Footer */
+#site-footer {
+  background-color: hsl(220, 40%, 15%);
+  color: #ffffff;
+  text-align: center;
+  font-size: 0.9rem;
+  line-height: 2.4;
+}
