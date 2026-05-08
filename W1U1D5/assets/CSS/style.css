@@ -321,7 +321,7 @@ input,
 textarea {
     font-family: "Montserrat", sans-serif;
     font-size: 1rem;
-    width: 60%;
+    width: 100%;
     background-color: #f5f7fb;
 }
 
@@ -332,8 +332,7 @@ textarea:focus {
 }
 
 #motivo {
-    width: 60%;
-
+    width: 100%;
 }
 
 #consenso {
@@ -369,4 +368,5 @@ button:hover {
     font-size: 0.9rem;
     line-height: 2.4;
     padding: 100px 20px;
+    
 }
